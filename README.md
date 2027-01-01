@@ -1,3 +1,5 @@
+[**Open the repository’s MotionSites showcase ↗**](./showcase.html)
+
 # mobilebasic
 
 > mobilebasic - mobile app project setup, configuration and orchestration.
